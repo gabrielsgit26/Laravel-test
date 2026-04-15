@@ -10,7 +10,7 @@ use Illuminate\View\View;
 
 class ProductController extends Controller
 {
-    private string $storagePath = 'app/products.json';
+    private string $storagePath = 'products.json';
 
     public function index(): View
     {

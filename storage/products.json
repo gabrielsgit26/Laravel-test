@@ -19,12 +19,5 @@
         "quantity_in_stock": 20,
         "price_per_item": 34.25,
         "datetime_submitted": "2026-04-16T09:10:00+00:00"
-    },
-    {
-        "id": "55eca825-4724-4d02-a717-b3b72f90a3da",
-        "product_name": "aaa",
-        "quantity_in_stock": 2,
-        "price_per_item": 2,
-        "datetime_submitted": "2026-04-15T19:50:12+00:00"
     }
 ]
