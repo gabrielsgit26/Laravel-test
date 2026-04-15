@@ -1,0 +1,30 @@
+[
+    {
+        "id": "8e682f09-5fa8-4a16-bd4d-86f7d68ea589",
+        "product_name": "Wireless Mouse",
+        "quantity_in_stock": 15,
+        "price_per_item": 19.99,
+        "datetime_submitted": "2026-04-16T09:00:00+00:00"
+    },
+    {
+        "id": "7c2c0a2e-9d99-4f2e-a2a4-64cb87f1c28e",
+        "product_name": "Mechanical Keyboard",
+        "quantity_in_stock": 8,
+        "price_per_item": 79.5,
+        "datetime_submitted": "2026-04-16T09:05:00+00:00"
+    },
+    {
+        "id": "bcf216f2-2c4d-4b67-ac5a-f5a695f3d4ef",
+        "product_name": "USB-C Hub",
+        "quantity_in_stock": 20,
+        "price_per_item": 34.25,
+        "datetime_submitted": "2026-04-16T09:10:00+00:00"
+    },
+    {
+        "id": "55eca825-4724-4d02-a717-b3b72f90a3da",
+        "product_name": "aaa",
+        "quantity_in_stock": 2,
+        "price_per_item": 2,
+        "datetime_submitted": "2026-04-15T19:50:12+00:00"
+    }
+]
