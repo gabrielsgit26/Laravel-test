@@ -91,6 +91,43 @@ class ProductController extends Controller
             'sum_total_value' => $this->sumTotalValue($items),
         ]);
     }
+    
+    private function readItems(): array
+    {
+        $fullPath = storage_path($this->storagePath);
 
-  
+        if (! File::exists($fullPath)) {
+            return [];
+        }
+
+        $decoded = json_decode((string) File::get($fullPath), true);
+
+        if (! is_array($decoded)) {
+            return [];
+        }
+
+        usort($decoded, static function (array $a, array $b): int {
+            return strcmp((string) ($a['datetime_submitted'] ?? ''), (string) ($b['datetime_submitted'] ?? ''));
+        });
+
+        return array_values($decoded);
+    }
+
+   
+    private function writeItems(array $items): void
+    {
+        File::ensureDirectoryExists(storage_path('app'));
+        File::put(storage_path($this->storagePath), json_encode($items, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES));
+    }
+
+
+    private function sumTotalValue(array $items): float
+    {
+        return array_reduce($items, static function (float $carry, array $item): float {
+            $qty = (float) ($item['quantity_in_stock'] ?? 0);
+            $price = (float) ($item['price_per_item'] ?? 0);
+
+            return $carry + ($qty * $price);
+        }, 0.0);
+    }
 }
